@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "MayorElection",
+    "Projects": [
+      {
+        "Path": "src\\MayorElection.WinForms\\MayorElection.WinForms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="software-structure" name="Структура ПС">
+    <mxGraphModel dx="1300" dy="930" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="930" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Структура ПС" style="text;strokeColor=none;fillColor=none;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=24;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="15" width="600" height="40" />
+        </mxCell>
+        <mxCell id="pc" value="«device»&#10;Компьютер пользователя" style="shape=cube;size=12;verticalAlign=top;spacingTop=20;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=21;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="35" y="70" width="1230" height="820" />
+        </mxCell>
+        <mxCell id="runtime" value="«executionEnvironment»&#10;Windows 10/11, .NET 8 Desktop Runtime" style="shape=cube;size=12;verticalAlign=top;spacingTop=20;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=20;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="175" width="710" height="620" />
+        </mxCell>
+        <mxCell id="storage" value="Файловая система" style="rounded=0;verticalAlign=top;spacingTop=12;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=21;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="815" y="175" width="410" height="620" />
+        </mxCell>
+        <mxCell id="ui" value="«artifact»&#10;MayorElection.WinForms.exe&#10;Формы, настройка DI и запуск" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="260" y="290" width="320" height="90" />
+        </mxCell>
+        <mxCell id="data" value="«artifact»&#10;MayorElection.Data.dll&#10;AppDbContext, репозиторий,&#10;Unit of Work, Identity EF stores" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="85" y="480" width="310" height="110" />
+        </mxCell>
+        <mxCell id="services" value="«artifact»&#10;MayorElection.Services.dll&#10;AuthService, CandidateService,&#10;ListOrderService, ExportService" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="435" y="480" width="315" height="110" />
+        </mxCell>
+        <mxCell id="domain" value="«artifact»&#10;MayorElection.Domain.dll&#10;Сущности, перечисления, контракты" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="260" y="670" width="340" height="90" />
+        </mxCell>
+        <mxCell id="db" value="SQLite&#10;Кандидаты и пользователи Identity" style="shape=cylinder3;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="845" y="300" width="350" height="105" />
+        </mxCell>
+        <mxCell id="json" value="JSON-файл&#10;Список кандидатов" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="845" y="495" width="350" height="80" />
+        </mxCell>
+        <mxCell id="config" value="appsettings.json&#10;Конфигурация приложения" style="shape=note;size=15;html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=18;fontColor=#000000;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="845" y="675" width="350" height="80" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=1;exitX=0.25;exitY=1.0;entryX=0.5;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="ui" target="data">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=1;exitX=0.75;exitY=1.0;entryX=0.49206349206349204;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="ui" target="services">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=1;exitX=0.5;exitY=1.0;entryX=0.2647058823529412;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="data" target="domain">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=1;exitX=0.49206349206349204;exitY=1.0;entryX=0.7352941176470589;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="services" target="domain">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge4" value="EF Core SQLite" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=0;exitX=0.5;exitY=0.0;entryX=0.0;entryY=0.49523809523809526;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="data" target="db">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="240" y="430" />
+              <mxPoint x="795" y="430" />
+              <mxPoint x="795" y="352" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="JSON" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=0;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="services" target="json">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge6" value="Настройки" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;labelBackgroundColor=#ffffff;dashed=0;exitX=1.0;exitY=0.5;entryX=0.5;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="config" target="ui">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1245" y="715" />
+              <mxPoint x="1245" y="265" />
+              <mxPoint x="420" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
